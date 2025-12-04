@@ -1,5 +1,7 @@
 ﻿{
   "$schema": "http://json.schemastore.org/launchsettings.json",
+  //iisSettings configures settings for when the application is run using IIS Express.
+  //we rarely use IIS Express in development, preferring to run the application directly using Kestrel.
   "iisSettings": {
     "windowsAuthentication": false,
     "anonymousAuthentication": true,
